@@ -54,3 +54,6 @@
 .sample-post{background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin-top:16px}
 .sample-post .english{margin-top:0;font-size:.9375rem;line-height:1.8}
 .sample-post .sample-jp{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line);font-size:.875rem;color:var(--muted);line-height:1.8}
+.step-index.bonus-badge { font-size: .95rem; font-weight: 700; letter-spacing: .04em; }
+.guide-intro .prepare li { background: #fff; }
+.notice .source-link { display: inline-block; margin-top: 8px; margin-right: 16px; }
