@@ -57,3 +57,13 @@
 .step-index.bonus-badge { font-size: .95rem; font-weight: 700; letter-spacing: .04em; }
 .guide-intro .prepare li { background: #fff; }
 .notice .source-link { display: inline-block; margin-top: 8px; margin-right: 16px; }
+.banner-block { width: min(100% - 48px, 760px); margin: 28px auto; }
+.banner-block .line-banner { margin-top: 0; }
+@media (max-width: 700px) { .banner-block { width: calc(100% - 40px); margin: 20px auto; } }
+.top-greeting { width: min(100% - 48px, 760px); margin: 0 auto 20px; text-align: center; }
+.top-greeting p { margin: 0; }
+.top-greeting-cta { font-weight: 700; font-size: 1.1rem; }
+.top-greeting-name { margin-top: 6px; font-size: .95rem; }
+@media (max-width: 700px) { .top-greeting { width: calc(100% - 40px); } }
+.top-lead { width: min(100% - 48px, 760px); margin: 0 auto 24px; text-align: center; font-size: clamp(1.5rem, 3vw, 2.2rem); }
+@media (max-width: 700px) { .top-lead { width: calc(100% - 40px); } }
